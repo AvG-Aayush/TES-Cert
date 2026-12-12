@@ -4,8 +4,8 @@ A simple web app for creating certificates in bulk. Upload a participant spreads
 
 ## How to use
 
-1. Open the deployed website.
-2. Upload a registration spreadsheet in **CSV, XLSX, or XLS format**.
+1. Open the website.
+2. Upload a registration excel sheet.
 3. Make sure the spreadsheet contains these column headers:
 
    | Column | Description |
@@ -15,7 +15,7 @@ A simple web app for creating certificates in bulk. Upload a participant spreads
    | `year` | Participant's year |
    | `branch` | Participant's branch |
 
-4. Upload the certificate design as a **PNG or JPG** image.
+4. Upload the certificate design image.
 5. Choose which participant details should appear on the certificate.
 6. Drag the visible sample text on the preview to position each field.
 7. Select a field to adjust its text size, alignment, and colour.
@@ -35,7 +35,3 @@ A simple web app for creating certificates in bulk. Upload a participant spreads
 - jsPDF
 - JSZip
 - SheetJS (`xlsx`)
-
-## Using the app
-
-The app is deployed on Vercel and can be accessed through its public website. No local setup is needed for people who just want to create certificates.
